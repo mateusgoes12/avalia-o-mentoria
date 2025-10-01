@@ -1,0 +1,37 @@
+import java.util.Scanner;
+public class questao1 {
+ public class void main(String[] args){
+ DOUGLE N1,N2,N3,N4,N5,N6,N7,N8,BIMESTRE1,BIMESTRE2,BIMESTRE3,BIMESTRE4,SEMESTRE1,SEMESTRE2,MÉDIA FINAL;
+Scanner Dteclado = NEW SCANNER(System.in);
+SYSTEM.OUT.PRINTLN("DiGite a primeira nota");
+N1= Dteclado.nextDouble();
+System.put.println("DIGITE A SEGUNDA NOTA");
+n2 = Dteclado.nextDouble();
+System.put.println("DIGITE A terceira nota");
+N3 = Dteclado.nextDouble();
+System.put.println("DIGITE a quarta nota");
+N4 = Dteclado.nextDouble();
+System.put.println("DiGite A QUINTA NOTA");
+N5 = Dteclado.nextDouble();
+System.put.println("DIGITE A SEXTA NOTA");
+n6 = Dteclado.nextDouble();
+System.put.println("DIGITE a setima nota");
+N7 = Dteclado.nextDouble();
+System.put.println("DIGITE A OITAVA NOTA");
+N8 = Dteclado.nextDouble();
+BIMESTRE1 = (N1+N2)/2;
+BIMESTRE2 = (n3+n4)/2;
+BIMESTRE3 = (N5+N6)/2;
+BIMESTRE4 = (n7+N8)/2;
+SEMESTRE1 = (BIMESTRE1+BIMESTRE2)/2;
+SEMESTRE2 = (BIMESTRE2+BIMESTRE4)/2;
+NOTA FINAL = (SEMESTRE1+SEMESTRE2)/2;
+System.put.println(BIMESTRE1);
+System.put.println(BIMESTRE2);
+System.put.println(SEMESTRE1);
+System.put.println(BIMESTRE3);
+System.put.println(BIMESTRE4);
+System.put.println(BIMESTRE2);
+System.put.println(media final);
+  }
+}
